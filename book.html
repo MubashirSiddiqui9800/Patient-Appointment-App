@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Appointment | Patient App</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex justify-center items-center h-screen">
+  
+  <div class="bg-white p-8 rounded-2xl shadow-xl w-96">
+    <h2 class="text-2xl font-bold mb-4 text-center text-blue-700">Book an Appointment</h2>
+
+    <form id="bookingForm" class="space-y-4">
+      <input type="text" id="patientName" placeholder="Patient Name" class="border w-full p-2 rounded-md" required>
+
+      <select id="hospital" class="border w-full p-2 rounded-md" required>
+        <option value="">Select Hospital</option>
+        <option value="Agha Khan">Agha Khan</option>
+        <option value="Liaquat">Liaquat</option>
+        <option value="Indus">Indus</option>
+      </select>
+
+      <select id="doctorName" class="border w-full p-2 rounded-md" required>
+        <option value="">Select Doctor</option>
+        <option value="Dr. Ali">Dr. Ali</option>
+        <option value="Dr. Sara">Dr. Sara</option>
+        <option value="Dr. Zain">Dr. Zain</option>
+      </select>
+
+      <input type="datetime-local" id="appointmentTime" class="border w-full p-2 rounded-md" required>
+
+      <button class="bg-blue-600 text-white w-full p-2 rounded-md hover:bg-blue-700">
+        Book Appointment
+      </button>
+    </form>
+  </div>
+
+  <script type="module" src="booking.js"></script>
+</body>
+</html>
